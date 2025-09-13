@@ -1,4 +1,3 @@
-```markdown
 # ClipMaster (2007 remake / 2025 revival) — Static + PHP demo
 
 This repository is a lightweight demo of a video sharing site (ClipMaster) built as an HTML5/CSS/JS front-end with simple PHP endpoints for Sign Up / Log In / Upload. It is intended as a starter project you can host locally (with PHP) or host the static parts on GitHub Pages.
